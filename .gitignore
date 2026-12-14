@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env*
+资料/
+*.pdf
+*.docx
+*.xlsx
+config.json
+watchlist.json
+*.jsonl

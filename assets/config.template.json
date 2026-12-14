@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "project_root": null,
+  "storage_dir": null,
+  "timezone": "Asia/Shanghai",
+  "daily_fulltext_target": null,
+  "daily_fulltext_target_recommended": 10,
+  "daily_fulltext_target_confirmed": false,
+  "lookback_days": 30,
+  "last_successful_search_at": null,
+  "source_checkpoints": {},
+  "research_interests": {
+    "confirmed_topics": [],
+    "priority_order": [],
+    "suggested_topics": []
+  },
+  "preferences_updated_at": null,
+  "preference_sources": {},
+  "onboarding": {
+    "status": "in_progress",
+    "current_question_id": "project_root",
+    "question_channel": "question_box",
+    "updated_at": null,
+    "questions": [
+      {
+        "question_id": "project_root",
+        "status": "not_asked",
+        "raw_answer": null,
+        "saved_fields": [],
+        "saved_at": null
+      },
+      {
+        "question_id": "daily_fulltext_target",
+        "status": "not_asked",
+        "raw_answer": null,
+        "saved_fields": [],
+        "saved_at": null
+      },
+      {
+        "question_id": "research_interests",
+        "status": "not_asked",
+        "raw_answer": null,
+        "saved_fields": [],
+        "saved_at": null
+      },
+      {
+        "question_id": "research_interest_priority",
+        "status": "not_asked",
+        "raw_answer": null,
+        "saved_fields": [],
+        "saved_at": null
+      },
+      {
+        "question_id": "expected_reading_time",
+        "status": "not_asked",
+        "raw_answer": null,
+        "saved_fields": [],
+        "saved_at": null
+      }
+    ]
+  },
+  "automation": {
+    "status": "not_configured",
+    "kind": null,
+    "primary_task_id": null,
+    "retry_task_id": null,
+    "expected_reading_time": null,
+    "search_start_time": null,
+    "timezone": "Asia/Shanghai",
+    "lead_minutes": 30,
+    "retry_interval_minutes": 60,
+    "schedule_next_day_during_reading": true,
+    "cancel_remaining_retries_after_success": true,
+    "next_scheduled_for": null,
+    "scheduler_timezone": null,
+    "time_conversion_rule": null,
+    "schedule_time_confirmation": null
+  }
+}

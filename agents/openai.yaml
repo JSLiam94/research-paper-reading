@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研论文研读"
+  short_description: "按研究领域检索和研读科研论文，维护易读作者库，生成带原图讲解的规范中文 Word"
+  default_prompt: "使用 $research-paper-reading；首次使用请通过询问框逐项完成我的个人配置，保存后再开始论文研读；已有配置则继续每日研读。"
