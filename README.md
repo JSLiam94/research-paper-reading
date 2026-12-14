@@ -25,3 +25,7 @@ git clone https://github.com/JSLiam94/research-paper-reading.git "${CODEX_HOME:-
 建议将论文和阅读记录保存在仓库外。仓库提供空白关注库和配置模板。请勿提交个人配置、作者联系资料、阅读记录或第三方论文全文。
 
 [团队使用指南](references/team-use.md) · [报告规范](references/report-spec.md) · [任务恢复与交付核验](references/run-recovery.md)
+
+## 许可证
+
+本项目的原创代码、模板和文档采用 [MIT 许可证](LICENSE)，允许使用、修改、分发和商用。分发时请保留版权声明和许可声明。第三方论文、图片、数据集及依赖项的使用须遵循各自的许可条款。
